@@ -178,10 +178,10 @@ const EXPERIENCES: ExperienceItem[] = [
     ],
   },
   {
-    id: "elite-coders",
+    id: "elite-coders Summer Of Code-2026",
     year: "2026",
     role: "Contributor & Project Admin",
-    company: "Elite Coders",
+    company: "Elite Coders Summer Of Code-2026",
     date: "June 2026 – August 2026",
     duration: "3 months",
     location: "Remote",
